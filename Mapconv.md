@@ -1,4 +1,4 @@
-Mapconv was created back in, well, probably 2000 or so. It is in C, and it mainly takes an [NMR](NMR) ("new map routine") file which specifies a [PIX](PIX) file, a BMP file, and a list of rectangles within the BMP to read from.
+Mapconv was created back in, well, probably 2000 or so. It is in C, and it mainly takes an [NMR](NMR) ("new map routine") file which specifies a [PIX](PIX) file, a BMP file, and a list of rectangles within the BMP to read from. Any script that calls it requires [256.bmp](256.bmp) in its local directory.
 
 Mapconv has several flags as well.
 
